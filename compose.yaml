@@ -1,5 +1,7 @@
+name: foodnoms-api
+
 services:
-  snacktrace:
+  foodnoms-api:
     build: .
     environment:
       FOODNOMS_DB_PATH: /foodnoms/db.db

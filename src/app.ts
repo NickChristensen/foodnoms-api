@@ -100,7 +100,7 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
     if (!database) throw new Error('FoodNoms database is not configured')
     return database
   }
-  await app.register(swagger, {openapi: {openapi: '3.1.2', info: {title: 'SnackTrace API', version: '2.0.0', description: 'Read-only JSON API for a FoodNoms SQLite database.', license: {name: 'ISC', identifier: 'ISC'}}, servers: [{url: '/'}], security: []}})
+  await app.register(swagger, {openapi: {openapi: '3.1.2', info: {title: 'FoodNoms API', version: '2.0.0', description: 'Read-only JSON API for a FoodNoms SQLite database.', license: {name: 'ISC', identifier: 'ISC'}}, servers: [{url: '/'}], security: []}})
 
   app.setErrorHandler((error, request, reply) => {
     const applicationError = error as Error & {statusCode?: number; validation?: unknown}

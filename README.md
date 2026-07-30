@@ -1,6 +1,6 @@
-# SnackTrace API
+# FoodNoms API
 
-SnackTrace is a read-only HTTP API over a local FoodNoms SQLite database. It uses Fastify 5, TypeBox request validation, Kysely with better-sqlite3, and returns JSON for every successful and failed request.
+FoodNoms API is a read-only HTTP API over a local FoodNoms SQLite database. It uses Fastify 5, TypeBox request validation, Kysely with better-sqlite3, and returns JSON for every successful and failed request.
 
 ## Run locally
 
@@ -35,6 +35,13 @@ FOODNOMS_DIR="$HOME/Library/Containers/com.algebraiclabs.foodnoms/Data/Documents
 ```
 
 The Compose service is loopback-only, non-root, read-only, and mounts `FOODNOMS_DIR` at `/foodnoms:ro`.
+
+The Compose project and service are explicitly named `foodnoms-api`, so running it from another checkout path preserves the same container, network, and volume names. Before the first deployment from this repository, replace the former `snacktrace` project to avoid a duplicate service:
+
+```sh
+docker compose -p snacktrace down --remove-orphans
+FOODNOMS_DIR="$HOME/Library/Containers/com.algebraiclabs.foodnoms/Data/Documents" docker compose up --build -d
+```
 
 ## Verification
 

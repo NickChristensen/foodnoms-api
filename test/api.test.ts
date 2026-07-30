@@ -7,7 +7,7 @@ import {dirname, join} from 'node:path'
 import {buildApp} from '../src/app.js'
 import {createCalibratedFixture, createFixture} from './fixture.js'
 
-describe('SnackTrace API', () => {
+describe('FoodNoms API', () => {
   const apps: Awaited<ReturnType<typeof buildApp>>[] = []
   afterEach(async () => Promise.all(apps.splice(0).map((app) => app.close())))
 

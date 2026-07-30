@@ -1,7 +1,10 @@
 {
-  "name": "snacktrace",
+  "name": "foodnoms-api",
   "version": "2.0.0",
   "description": "Read-only FoodNoms HTTP API",
+  "repository": "github:NickChristensen/foodnoms-api",
+  "bugs": "https://github.com/NickChristensen/foodnoms-api/issues",
+  "homepage": "https://github.com/NickChristensen/foodnoms-api",
   "license": "ISC",
   "type": "module",
   "engines": {"node": ">=24"},
